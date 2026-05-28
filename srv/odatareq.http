@@ -1,0 +1,20 @@
+post http://localhost:4004/odata/v4/sales-order-srv/SalesOrderHeaderSet
+Content-Type: application/json
+
+{
+    "description" : "hello jesmond",
+    "modifiedBy" : "jesmond",
+    "itemDetails" : [
+
+        {
+            "product" : "123",
+            "quantity" : 10,
+            "modifiedBy" : "jesmond"
+        },
+        {
+            "product" : "1234",
+            "quantity" : 10.1,
+            "modifiedBy" : "jesmond"
+        }      
+    ]
+}
